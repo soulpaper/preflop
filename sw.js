@@ -1,6 +1,6 @@
-const CACHE = 'preflop-v9';
+const CACHE = 'preflop-v10';
 const ASSETS = [
-  './', './index.html', './app.js',
+  './', './index.html', './app.js', './ranges-data.json',
   './react.production.min.js', './react-dom.production.min.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-mask.png'
 ];
